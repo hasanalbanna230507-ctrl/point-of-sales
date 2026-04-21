@@ -1,0 +1,190 @@
+/* Tambahan CSS untuk manajemen barang */
+.nav-menu {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    background: #f0f2f5;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.nav-btn.active {
+    background: #1a73e8;
+    color: white;
+}
+
+.menu-content {
+    display: none;
+}
+
+.menu-content.active {
+    display: block;
+}
+
+.barang-management {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-barang {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-simpan, .btn-reset {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-simpan {
+    background: #28a745;
+    color: white;
+}
+
+.btn-reset {
+    background: #6c757d;
+    color: white;
+}
+
+.search-box {
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.barang-table, .laporan-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.barang-table th, .barang-table td,
+.laporan-table th, .laporan-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.barang-table th, .laporan-table th {
+    background: #f8f9fa;
+    font-weight: bold;
+}
+
+.btn-edit, .btn-hapus {
+    padding: 5px 10px;
+    margin: 0 3px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background: #ffc107;
+    color: #333;
+}
+
+.btn-hapus {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-edit:hover, .btn-hapus:hover {
+    opacity: 0.8;
+}
+
+.stok-render {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.cart-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.btn-reset {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.filter-laporan {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn-filter-laporan, .btn-cetak {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-filter-laporan {
+    background: #1a73e8;
+    color: white;
+}
+
+.btn-cetak {
+    background: #28a745;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .barang-management {
+        grid-template-columns: 1fr;
+    }
+    
+    .filter-laporan {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
